@@ -1,0 +1,5 @@
+<key>NSBluetoothAlwaysUsageDescription</key>
+<string>Приложение ищет Bluetooth-устройства рядом.</string>
+
+<key>NSBluetoothPeripheralUsageDescription</key>
+<string>Необходимо для поиска устройств.</string>
